@@ -38,4 +38,4 @@ curl -F "document=@1.jpg"  http://dlib-brown.edina.ac.uk/api/images/newImageCont
 
 ```
 
-See the [Loopback Deploy Documentation](https://docs.strongloop.com/display/public/LB/Deploying+your+application) for further information.
+See the [Loopback Deploy Documentation](https://docs.strongloop.com/display/public/LB/Deploying+your+application) and  [Deploying in production](http://strong-pm.io/prod/) for further information.
