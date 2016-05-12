@@ -20,10 +20,10 @@ sudo /sbin/initctl start strong-pm
 # Check logs
 tail -f /var/log/messages
 
-# Package
+# Package a project (from local machine)
 slc build --install --scripts --pack
 
-# Deploy (from local machine)
+# Deploy 
 slc deploy http://localhost:8701/ ../estates-api-1.0.0.tgz
 
 # Change profile
@@ -37,3 +37,5 @@ curl -F "document=@1.jpg"  http://dlib-brown.edina.ac.uk/api/images/newImageCont
 
 
 ```
+
+See [Loopback Deploy Documentation](https://docs.strongloop.com/display/public/LB/Deploying+your+application) for further information.
