@@ -18,4 +18,6 @@ sudo /sbin/initctl start strong-pm
 curl 'localhost:8701'
 # Check status with
 sudo /sbin/initctl status strong-pm
+#status
+slc ctl -C http://localhost:8701/
 ```
